@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a0f">
+<title>Plont Client 6.0 · Minecraft Java y Bedrock</title>
+<meta name="description" content="Explorá los 57 módulos de Plont para Minecraft Java. Abrí el vestidor, editá tu HUD y descargá la edición para Fabric o Forge.">
+<meta property="og:site_name" content="Plont">
+<meta property="og:title" content="Plont Client 6.0 · Minecraft Java y Bedrock">
+<meta property="og:description" content="Explorá los 57 módulos de Plont para Minecraft Java. Abrí el vestidor, editá tu HUD y descargá la edición para Fabric o Forge.">
+<meta property="og:type" content="website"><meta property="og:url" content="./">
+<meta property="og:image" content="assets/panel-7.png">
+<meta property="og:image:width" content="1580"><meta property="og:image:height" content="928">
+<meta property="og:image:alt" content="El panel de Plont Client 6.0 para Minecraft Java.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="assets/panel-7.png">
+<meta name="twitter:title" content="Plont Client 6.0 · Minecraft Java y Bedrock">
+<link rel="icon" href="assets/favicon-64.png"><link rel="stylesheet" href="style.css">
+<script defer src="versions.js"></script><script defer src="site.js"></script><script defer src="assets/cliente.js"></script>
+<link rel="stylesheet" href="assets/rubi.css">
+<script defer src="assets/options.js"></script><script defer src="assets/panel.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="win" viewBox="0 0 20 20"><path fill="currentColor" d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zM11 11h9v9h-9z"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4.8a18 18 0 0 0-4.9-1.5L14.5 4.5a17 17 0 0 0-5 0l-.6-1.2A18 18 0 0 0 4 4.8C1 9.3.2 13.6.6 17.8a18 18 0 0 0 6.1 3.1l1.2-2-1.9-1 .5-.4c3.4 1.5 7.6 1.5 11 0l.5.4-1.9 1 1.2 2a18 18 0 0 0 6.1-3.1C24 12.8 22.6 8.5 20 4.8ZM8.2 15.6c-2.8 0-2.8-5.3 0-5.3s2.8 5.3 0 5.3Zm7.6 0c-2.8 0-2.8-5.3 0-5.3s2.8 5.3 0 5.3Z"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="game" viewBox="0 0 24 24"><path d="M7 4h10q3 0 4 6l1 7q0 5-6-1H8q-6 6-6 1l1-7q1-6 4-6ZM6 10h4m-2-2v4m6-1h.2M17 9h.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></symbol>
+</svg>
+<header id="arriba"><nav class="wrap">
+<a class="brand" href="#arriba"><img src="assets/plont.png" width="37" height="40" alt="">Plont</a>
+<div id="links"><a href="#panel">Módulos</a><a href="#vestidor">Vestidor</a><a href="#hud">HUD</a><a href="#demo">Launcher</a><a href="#ayuda">Ayuda</a></div>
+<a class="btn chat" href="https://discord.gg/lyros" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>Discord</a>
+<button id="menu" aria-label="Menú" aria-controls="links" aria-expanded="false">☰</button></nav></header>
+<main>
+<section class="hero">
+<div class="vista" aria-hidden="true"></div><div class="veil"></div>
+<div class="snow" aria-hidden="true"></div>
+<div class="wrap intro">
+<div class="edition"><span>V6.0</span> Minecraft Java</div>
+<h1>Plont Client<span>.</span></h1>
+<p>Elegí entre 57 módulos, combiná tus cosméticos y acomodá el HUD a tu manera.</p>
+<div class="actions"><button class="btn red" data-modal="downloads"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 9l6 6 6-6M4 15v5h16v-5"/></svg>Descargar Plont</button><a class="btn dark" href="#panel">Probar el panel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a></div>
+<div class="info">Fabric 1.21.4 <i>·</i> Forge 1.8.8 y 1.8.9 <i>·</i> <a href="#bedrock">Bedrock 4.0</a></div>
+<div class="scenes" aria-label="Paisaje de portada"><button data-scene="0" aria-label="Ocaso" aria-pressed="true"></button><button data-scene="1" aria-label="Medianoche" aria-pressed="false"></button><button data-scene="2" aria-label="Pandora" aria-pressed="false"></button><span id="skyLabel" aria-live="polite">Ocaso</span></div>
+</div>
+</section>
+<section id="panel" class="wrap">
+<div class="bar clientbar"><div><div class="eyebrow">Demo interactiva</div><h2>El panel de <kbd>Insert</kbd></h2></div><button class="under" data-modal="cliente">Guía de instalación</button></div>
+<div class="lab">
+<div class="labHead">
+  <div><img src="assets/plont.png" alt="" width="37" height="37"><b>PLONT</b><span>6.0</span></div>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg><input type="search" id="finder" maxlength="40" placeholder="Buscar" aria-label="Buscar módulo"><kbd>Ctrl F</kbd></label>
+  <button id="foldPanel" title="Minimizar panel" aria-label="Minimizar panel" aria-expanded="true">−</button>
+</div>
+<div class="labBody"><aside><div id="sections" aria-label="Categorías del panel"></div><select id="pickSection" aria-label="Categoría del panel"><option value="" disabled>Categorías</option></select><button id="profile"></button></aside>
+<div class="labMain">
+<div class="strip"><button id="activeOnly"></button><div id="pager"><button id="prevPage" aria-label="Página anterior">‹</button><output id="pageCount"></output><button id="nextPage" aria-label="Página siguiente">›</button></div><a href="#hud">Editar HUD <span>›</span></a></div>
+<div id="modGrid" aria-live="polite"></div>
+<div class="strip foot"><button id="restore">Restablecer perfil</button><span id="panelTip">Marcá tus favoritos y probá cada control.</span></div>
+</div></div></div>
+<p class="hint">Esta demo usa los ajustes del cliente Java. Los cambios se quedan en esta página hasta que recargués. Dentro del juego, abrí Controles para cambiar los atajos.</p>
+</section>
+<section id="vestidor" class="wrap">
+<div class="bar clientbar"><h2>Vestidor</h2>
+<div class="tabs" aria-label="Conjuntos"><button data-look="1" aria-pressed="true">Inferno</button><button data-look="2">Boreal</button><button data-look="3">Sakura</button><button data-look="4">Cosmos</button></div>
+<button id="turn" class="btn dark" title="Ver el otro lado"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"><path d="M18 5.5C15 4.2 2 4 2 11c0 5 9 7 15 4M13 12l4.5 3-3 4M21 8v2"/></svg>Girar</button></div>
+<div class="fitting">
+<div id="mirror">
+<div class="studio"><div id="rotateModel" role="slider" aria-label="Giro del modelo de Java" aria-valuemin="0" aria-valuemax="345" aria-valuenow="0" tabindex="0"></div>
+<div class="lookActions"><button class="btn dark" id="turnHot">Girar</button><button class="btn dark" id="lookHot">Otro conjunto ›</button></div></div></div>
+<aside class="ward"><span class="eyebrow">Vista de Java</span>
+<h3 id="outfit" aria-live="polite">Inferno</h3><p id="pieces"></p>
+<div class="bedgear"><b>En Bedrock</b><div id="gear"></div><p id="bedpieces"></p></div>
+<button class="under" data-modal="cliente">Instalar en mi juego</button></aside></div>
+<p class="hint">Arrastrá el personaje para girarlo. En Java podés combinar accesorios de distintos conjuntos. En Bedrock tenés 20 opciones de partículas y tres tamaños para alas y compañeros.</p>
+</section>
+<section id="hud" class="wrap">
+<div class="bar clientbar"><h2>Probá el HUD</h2><div class="tabs"><button data-ed="java" aria-pressed="true">Java</button><button data-ed="bed">Bedrock</button></div>
+<button class="under" id="undo">Restablecer</button></div>
+<p class="hint" id="hudinfo"></p>
+<div id="workbench"><div id="sandbox" role="group" aria-label="Vista previa del HUD"><div class="reticle"></div><div id="widgets"></div></div>
+<div class="handle"><div id="mods" class="tabs" role="group" aria-label="Indicadores"></div>
+<div class="line"><label for="zoom"><span id="which">Tamaño</span> <output for="zoom" id="scale"></output></label>
+<input type="range" id="zoom" value="100" min="60" step="10" max="240">
+<select id="anchor" aria-label="Posición del grupo" hidden><option>Sobre la barra</option><option>Arriba izquierda</option><option>Arriba derecha</option><option>Arriba centro</option><option>Centro izquierda</option><option>Centro derecha</option></select>
+<div id="dyes" role="group" aria-label="Acento"><button aria-label="Rubí" data-dye="#ff6965" aria-pressed="true"></button><button aria-label="Polar" data-dye="#66def8"></button><button aria-label="Jade" data-dye="#75ecad"></button><button aria-label="Lila" data-dye="#d1a4ff"></button></div></div>
+</div></div>
+<p class="hint">Demo con valores de ejemplo. Los cambios quedan en esta página hasta recargar. En el juego, tus ajustes se guardan por perfil.</p>
+</section>
+<div class="band" id="bedrock"><div class="wrap block">
+<div class="copy"><span class="eyebrow">Bedrock · 26.70+</span><h2>Un archivo para tu mundo</h2>
+<p>Elegí un HUD compacto, PvP, exploración, construcción o parkour. Guardá un favorito y alterná entre Personal y Clean. Para reducir el trabajo del dispositivo, dejá activo el modo ligero.</p>
+<a class="btn red" download href="downloads/Plont-4.0-Bedrock.mcaddon"><svg><use href="#game"/></svg>Descargar para Bedrock</a></div>
+<div class="guide"><div><img src="assets/gear/panel.png" width="40" height="40" alt=""><h3>Abrí el Panel Plont</h3></div>
+<ol><li>Abrí el archivo con Minecraft y esperá la importación. Probalo en una copia de tu mundo.</li>
+<li>En los ajustes del mundo activá <b>Cliente 4.0</b> en Comportamiento y verificá <b>Recursos 4.0</b> en Recursos. Con el engranaje elegí Lite, Niebla o Rubí.</li>
+<li>Entrá, equipá el panel y tocá <b>Abrir Plont</b> o usá el botón de interacción. También podés escribir <code>/plont:menu</code>.</li></ol>
+<button class="under" data-modal="cliente">Ver compatibilidad y comandos</button></div></div></div>
+<section id="demo" class="wrap demo">
+<div class="launcherline"><div><span class="eyebrow">Aplicación para Windows</span><h2>PlontLauncher 6.0</h2><p class="hint">Incluye Plont para Forge 1.8.8 y 1.8.9. La instalación de Fabric 1.21.4 es manual.</p></div><a class="btn dark" download href="downloads/PlontLauncher-Setup-6.0.exe"><svg><use href="#win"/></svg>Descargar launcher</a></div>
+<div class="bar"><h2>Demo interactiva</h2>
+<div class="tabs" id="views" aria-label="Secciones de la demo"><button data-page="play" aria-pressed="true">Inicio</button><button data-page="accounts">Vestidor 3D</button><button data-page="instances">Instancias</button><button data-page="mods">Mods</button><button data-page="music">Música</button></div>
+<button class="expand" id="large" aria-label="Ampliar demo" title="Ampliar demo"><svg><use href="#expand"/></svg></button>
+</div>
+<div id="theater"><div class="theaterbar"><b>Demo de PlontLauncher</b><button id="shrink" class="btn">Cerrar</button></div>
+<div class="window"><iframe src="demo/index.html" title="PlontLauncher interactivo, con datos de ejemplo" allow="autoplay 'none'"></iframe></div>
+</div>
+<p class="hint">Arrastrá el personaje para girarlo. Los cambios se borran al recargar. Los mods son ejemplos y las descargas del juego se hacen en Windows.</p>
+</section>
+<section id="versiones" class="wrap block">
+<div class="copy"><span class="eyebrow">Versiones del launcher</span><h2>Un mundo por instancia</h2>
+<p>Elegí una versión y un cargador. Cada instancia guarda sus mods, texturas y opciones de video. Java se descarga al preparar el juego.</p>
+<div class="tabs filters"><button data-loader="vanilla" aria-pressed="true">Vanilla</button><button data-loader="forge">Forge</button><button data-loader="fabric">Fabric</button><button data-loader="quilt">Quilt</button></div>
+<p id="loaderHelp"></p><div id="versions" aria-live="polite"></div></div>
+<div class="feature">
+<div class="feature-art"><canvas id="model" width="420" height="510" aria-label="Traje Plont en 3D. Giralo con las flechas." tabindex="0"></canvas></div>
+<div><h3>Plont Lite</h3><p>Para equipos con poca memoria. Forge 1.8.8 con 1024 MiB de RAM, 4 chunks y un límite de 60 FPS. Tocá <kbd>Insert</kbd> en el juego para personalizar el HUD.</p>
+<button class="under" data-jump="video">Probar los ajustes</button></div></div>
+</section>
+<section class="band" id="comunidad"><div class="wrap block">
+<div class="copy"><span class="eyebrow">Discord · Lyros</span><h2>Tu launcher en Discord</h2>
+<p>Con Discord de escritorio abierto, activá «Mostrar actividad en Discord» en Ajustes y guardá. Tu estado cambia al navegar por Plont o entrar en una partida.</p>
+<a class="btn chat" href="https://discord.gg/lyros" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>Unirme a Lyros</a></div>
+<div class="rpc"><div class="bar"><strong>Vista previa en Discord</strong><svg><use href="#chat"/></svg></div><div class="presence"><img src="assets/plont.png" width="72" height="74" alt=""><div><h3>PlontLauncher</h3><p id="detail" aria-live="polite">Navegando por las instancias</p><small>PlontLauncher · Java Edition</small></div></div>
+<div class="tabs"><button data-status="0" aria-pressed="true">Instancias</button><button data-status="1">Vestidor</button><button data-status="2">Jugando</button></div></div>
+</div></section>
+<section class="wrap block faq" id="ayuda"><div class="copy"><span class="eyebrow">Ayuda</span><h2>Antes de jugar</h2><button class="btn red" data-modal="cliente">Cómo instalar Plont</button></div>
+<div>
+<details open><summary>¿Cuál es la diferencia entre las ediciones?</summary><p>Java 6.0 tiene 57 módulos. En Fabric, XRay filtra los bloques al reconstruir el terreno. En Forge, señala los minerales cercanos con contornos. Bedrock 4.0 conserva su propio panel y sus funciones originales.</p></details>
+<details><summary>¿Dónde está el menú del cliente?</summary><p>En Bedrock equipá el Panel Plont y usalo. Escribí <code>/plont:panel</code> si te falta el objeto y tenés espacio. En Java abrí el cliente con <kbd>Insert</kbd> y entrá en Vestidor o Editar HUD.</p></details>
+<details><summary>¿Por qué no aparece el HUD de Bedrock?</summary><p>Comprobá que ambos packs estén activos en el mundo. Probá sin otros packs que cambien la interfaz o escriban en la barra de acción. Si el juego ignora los ajustes de posición o escala, el texto puede quedar sobre la barra original.</p></details>
+<details><summary>¿Cómo instalo el launcher de Windows?</summary><p><button class="under" data-modal="install">Abrir la guía de PlontLauncher 6.0</button>. El launcher es opcional si ya tenés una instancia de Minecraft Java.</p></details><details><summary>¿Qué cuenta necesito?</summary><p>Usá tu licencia de Minecraft Java. PlontLauncher 6.0 usa un perfil local de 3 a 16 caracteres. No inicia sesión con Microsoft y no permite entrar a servidores que la exigen.</p></details>
+<details><summary>Escucho el juego pero no lo veo</summary><p>Con Minecraft abierto, tocá «Ver juego» en Inicio o «Recuperar ventana» en Rendimiento. Si sigue sin verse, cerrá el juego, volvé a 854 × 480 en Rendimiento y activá «Abrir Minecraft en ventana» en Ajustes.</p></details>
+<details><summary>¿Dónde consigo mods y OptiFine?</summary><p>En Mods explorá Modrinth, revisá las dependencias e instalá los archivos compatibles. Para Forge 1.8.8 el apartado OptiFine te lleva al sitio oficial y valida el JAR HD U I7 que importes. Se obtiene aparte.</p></details>
+<details><summary>¿Quién ve mi skin?</summary><p>El vestidor acepta PNG de 64 × 64 píxeles. El pack es local y también cambia otros modelos predeterminados en tu pantalla. La skin no se publica en tu cuenta.</p></details>
+<details><summary>¿Puedo quitar la nieve o cambiar la música?</summary><p>Desactivá «Copos de nieve» o activá «Reducir animaciones» en Ajustes. El reproductor incluye ocho instrumentales y podés añadir tus propios archivos para la sesión.</p></details>
+<details><summary>¿Qué se conserva al desinstalar?</summary><p>Se quitan el programa y los accesos directos. Tus instancias y recursos quedan en <code>%APPDATA%\PlontLauncher</code>. Antes de cambiar de versión, guardá una copia de tus mundos.</p></details>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#arriba"><img src="assets/plont.png" width="32" height="34" alt="">Plont</a><button data-modal="terms">Términos y condiciones</button><button data-modal="privacy">Privacidad</button><a href="downloads/SHA256.txt">SHA-256</a>
+<small>Proyecto independiente para Minecraft. Sin afiliación ni aprobación de Mojang o Microsoft.</small></footer>
+<dialog id="downloads"><form method="dialog"><button aria-label="Cerrar">×</button></form>
+<div class="eyebrow">Descargas</div><h2>Elegí tu versión</h2>
+<p>Para Java, usá el instalador o elegí un solo JAR para tu instancia.</p>
+<a class="downloadLine" download href="downloads/PlontLauncher-Setup-6.0.exe"><svg><use href="#win"/></svg><div><b>PlontLauncher 6.0</b><small>Windows x64 · Incluye Forge 1.8.8 y 1.8.9</small></div><strong>↓</strong></a>
+<a class="downloadLine" download href="downloads/Plont-Fabric-1.21.4-6.0.0.jar"><img src="assets/plont.png" alt=""><div><b>Fabric 1.21.4</b><small>Java 21 · Requiere Fabric API</small></div><strong>↓</strong></a>
+<a class="downloadLine" download href="downloads/Plont-1.8.9-6.0.0.jar"><img src="assets/plont.png" alt=""><div><b>Forge 1.8.9</b><small>Java 8 · Forge 11.15.1.2318</small></div><strong>↓</strong></a>
+<a class="downloadLine" download href="downloads/Plont-1.8.8-6.0.0.jar"><img src="assets/plont.png" alt=""><div><b>Forge 1.8.8</b><small>Java 8 · Forge 11.15.0.1655</small></div><strong>↓</strong></a>
+<a class="downloadLine" download href="downloads/Plont-4.0-Bedrock.mcaddon"><svg><use href="#game"/></svg><div><b>Bedrock 4.0</b><small>Complemento independiente · 26.70+</small></div><strong>↓</strong></a>
+<p>El instalador no tiene firma digital. <a href="downloads/SHA256.txt" target="_blank" rel="noopener">Verificar SHA-256</a></p>
+<button id="installGuide" class="under">Cómo instalar</button></dialog>
+<dialog id="cliente"><form method="dialog"><button aria-label="Cerrar">×</button></form><h2>Instalá Plont Client 6.0</h2>
+<h3>Java 1.21.4 · Fabric</h3>
+<p>Usá Java 21 y <a href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener">Fabric Loader</a> 0.16.14 o posterior. Copiá <a download href="downloads/Plont-Fabric-1.21.4-6.0.0.jar">Plont Fabric</a> y <a href="https://modrinth.com/mod/fabric-api/versions?g=1.21.4" target="_blank" rel="noopener">Fabric API</a> 0.119.4 para 1.21.4 a la carpeta <code>mods</code>. Abrí un mundo y presioná <kbd>Insert</kbd>.</p>
+<h3>Java 1.8.8 y 1.8.9 · Forge</h3>
+<p>Con el juego cerrado, retirá la versión anterior de Plont. Copiá el JAR de <a href="downloads/Plont-1.8.8-6.0.0.jar" download>1.8.8</a> o <a href="downloads/Plont-1.8.9-6.0.0.jar" download>1.8.9</a> en <code>mods</code> y arrancá Forge con Java 8.</p>
+<p>En ambas ediciones, usá <kbd>F5</kbd> para ver los accesorios. En Editar HUD, probá las plantillas con <kbd>P</kbd> y deshacé con <kbd>U</kbd>. Usá Utilidades en mundos propios o con permiso. El servidor puede corregir el movimiento y aplicar daño de caída.</p>
+<h3>Bedrock 26.70+ · Plont 4.0</h3><p>Abrí el <a href="downloads/Plont-4.0-Bedrock.mcaddon" download>.mcaddon</a> con Minecraft sin descomprimir. Activá Cliente y Recursos 4.0 en una copia del mundo. Solo funciona en mundos donde se activó el complemento.</p>
+<p>Usá el Panel Plont o <code>/plont:menu</code>. Con un hueco libre, <code>/plont:panel</code> recupera el objeto. En Rendimiento y acceso podés activar el gesto de agacharte dos veces.</p>
+<p>La interfaz de Bedrock está en pruebas. El tamaño y la posición dependen de que el juego aplique la interfaz del pack. Puede haber conflictos con otros HUD.</p>
+<p>Los cosméticos son locales. <a href="downloads/SHA256.txt" target="_blank" rel="noopener">Consultar huellas SHA-256</a></p></dialog><dialog id="install"><form method="dialog"><button aria-label="Cerrar">×</button></form><h2>Instalá PlontLauncher</h2>
+<ol><li>Descargá el instalador para Windows x64. Es un ejecutable sin firma digital. Podés consultar su <a href="downloads/SHA256.txt" target="_blank" rel="noopener">huella SHA-256</a>.</li>
+<li>Cerrá la versión anterior y abrí el instalador. Crea los accesos del escritorio e Inicio e instala WebView2 si hace falta.</li>
+<li>Dejá marcada «Abrir Plont y preparar Minecraft». La primera descarga de Java y el juego requiere internet y espacio adicional.</li>
+<li>Guardá tu nombre en Vestidor y tocá Jugar. Necesitás tu propia licencia de Minecraft Java.</li></ol>
+<a href="downloads/PlontLauncher-Setup-6.0.exe" download class="btn red"><svg><use href="#win"/></svg>Descargar para Windows</a></dialog>
+<dialog id="terms"><form method="dialog"><button aria-label="Cerrar">×</button></form><h2>Términos y condiciones</h2><p>Plont Client personaliza la interfaz de Java o la de un mundo de Bedrock. PlontLauncher es una aplicación independiente para organizar instalaciones locales de Minecraft Java en Windows. Usá una licencia válida y respetá el <a href="https://www.minecraft.net/es-es/eula" target="_blank" rel="noopener">acuerdo de Minecraft</a> y las reglas de cada servidor.</p><p>El juego y OptiFine se obtienen de sus autores. Revisá el origen, las licencias y las versiones de los mods que instales. Los mods ejecutan código en tu equipo. Guardá copias de tus mundos antes de modificarlos.</p><p>La demo es ilustrativa. Probar una instancia en la web no la instala en tu equipo.</p></dialog>
+<dialog id="privacy"><form method="dialog"><button aria-label="Cerrar">×</button></form><h2>Privacidad</h2><p>La demo mantiene tus elecciones en memoria hasta recargar la página. Las skins y pistas que elegís se procesan en tu navegador. Esta página no agrega analítica ni formularios de registro.</p><p>El cliente guarda las preferencias en la configuración de Java o en el mundo de Bedrock. PlontLauncher guarda tu perfil, skin e instancias en Windows. Para descargar y verificar archivos se conecta a los proveedores del juego, Java, cargadores y mods. Las búsquedas del catálogo se envían a Modrinth.</p><p>La actividad de Discord es opcional y empieza desactivada. Comunica la sección o el estado del juego y la hora de inicio. No incluye el nombre de tu perfil ni tus mundos. Los sitios enlazados aplican sus propias condiciones.</p></dialog>
+<script defer src="demo/avatar.js"></script>
+</body></html>

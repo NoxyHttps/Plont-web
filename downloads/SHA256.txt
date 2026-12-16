@@ -1,0 +1,5 @@
+934bbc6e9ddbdb2cbea7c4ae3a9c82c9834ce0f53bcc2450642a3f53a26b4293  Plont-1.8.8-6.0.0.jar
+97d31bc33f2a39d5017bf3ac1ca3df4d3927cfc4f468633a9b4846b558eee32f  Plont-1.8.9-6.0.0.jar
+d594335094ade120dff655da8f9bd8c95e8bbfec11b8236a4878ab10442b2b71  Plont-4.0-Bedrock.mcaddon
+6fbf02e759bbf349a996dc99a3af104bcd78a1482b36289691175e77c9ca29bd  Plont-Fabric-1.21.4-6.0.0.jar
+8ec31d2343aa95a0d40f7b065f7ebc6e9db07a9b4d868b4efe004664a0bded50  PlontLauncher-Setup-6.0.exe

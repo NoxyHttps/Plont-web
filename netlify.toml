@@ -1,0 +1,3 @@
+[build]
+ command = "node publish.mjs"
+ publish = "public"
